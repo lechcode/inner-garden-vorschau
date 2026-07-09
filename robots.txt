@@ -1,0 +1,3 @@
+# DEMO-Vorschau — nicht indexieren, bis Impressum & Datenschutz live und freigegeben sind.
+User-agent: *
+Disallow: /

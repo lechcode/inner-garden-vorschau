@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<!-- ENTHÜLLUNGSSEITE (QR-/Link-Ziel) für Juli · DEMO/Geschenk · noindex · von Lechcode -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Für dich, Juli — deine neue Inner-Garden-Website</title>
+  <meta name="description" content="Eine unverbindliche Design-Vorschau: So könnte sich Inner Garden als echte Website anfühlen. Ein Geschenk von Lechcode." />
+  <meta property="og:title" content="Für dich, Juli — deine neue Inner-Garden-Website" />
+  <meta property="og:description" content="Wir haben dir etwas mitgebracht: eine erste echte Website für Inner Garden." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:url" content="https://lechcode.github.io/inner-garden-vorschau/vorschau.html" />
+  <meta property="og:image" content="https://lechcode.github.io/inner-garden-vorschau/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="theme-color" content="#F5EFE4" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23F5EFE4'/%3E%3Cpath d='M16 26V13' stroke='%237C8A66' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M16 16c-4 0-6-2-6-6 4 0 6 2 6 6z' fill='%237C8A66'/%3E%3Cpath d='M16 14c4 0 6-2 6-6-4 0-6 2-6 6z' fill='%23A9B792'/%3E%3Ccircle cx='16' cy='9' r='2.4' fill='%23C4883B'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/fonts.css">
+  <style>
+    :root{
+      --cream:#F5EFE4;--cream-2:#EFE7D8;--paper:#FBF7EF;--ink:#2A3122;--text:#3C4433;--text-soft:#5E6B4B;
+      --forest:#313A2A;--forest-deep:#262E1F;--sage:#7C8A66;--sage-deep:#5E6B4B;--sage-soft:#E2E6D6;--sage-light:#AAB792;
+      --clay:#A9542F;--clay-deep:#8E4426;--blossom:#D8A08C;--honey:#C4883B;--bone:#E9E4D6;--bone-dim:#C3BCA8;--line:rgba(42,49,34,.13);
+      --serif:"Newsreader","Newsreader Fallback",Georgia,serif;--sans:"Figtree","Figtree Fallback",Arial,sans-serif;--script:"Great Vibes",cursive;
+      --radius:18px;--radius-lg:26px;--pill:999px;--ease:cubic-bezier(.22,.61,.36,1);
+    }
+    *{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{background:var(--cream);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip;}
+    .wrap{width:min(880px,92vw);margin-inline:auto;}
+    h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--ink);line-height:1.15;letter-spacing:-.01em;text-wrap:balance;}
+    a{color:var(--clay);}
+    section{padding-block:clamp(44px,7vw,84px);}
+    .eyebrow{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-deep);display:inline-flex;align-items:center;gap:.6em;}
+    .eyebrow svg{color:var(--sage);}
+    .btn{display:inline-flex;align-items:center;gap:.5em;font-weight:600;font-size:17px;padding:.9em 1.6em;border-radius:var(--pill);border:1.5px solid transparent;cursor:pointer;transition:transform .25s var(--ease),background .25s var(--ease);}
+    .btn .arr{transition:transform .25s var(--ease);}.btn:hover .arr{transform:translateX(4px);}
+    .btn-primary{background:var(--clay);color:#fff;box-shadow:0 10px 22px -12px rgba(169,84,47,.7);}
+    .btn-primary:hover{background:var(--clay-deep);transform:translateY(-2px);}
+
+    /* Intro */
+    .intro{background:radial-gradient(120% 90% at 88% 6%,#ECD9B4 0,rgba(236,217,180,0) 46%),var(--cream);padding-top:clamp(40px,7vw,72px);}
+    .brand-line{display:flex;align-items:center;gap:.5em;margin-bottom:1.6rem;}
+    .brand-line svg{width:30px;height:30px;color:var(--sage);}
+    .brand-line b{font-family:var(--script);font-weight:400;font-size:30px;color:var(--ink);line-height:.8;}
+    .intro h1{font-size:clamp(34px,6vw,58px);}
+    .intro h1 em{font-style:italic;color:var(--clay);}
+    .intro .lead{font-size:clamp(18px,2.2vw,22px);color:var(--text);margin-top:1.4rem;max-width:60ch;}
+    .intro .sig{margin-top:1.6rem;color:var(--text-soft);font-style:italic;font-family:var(--serif);font-size:19px;}
+
+    /* Phone */
+    .phone-sec{background:var(--cream-2);}
+    .phone-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,56px);align-items:center;}
+    .phone{width:250px;flex:none;justify-self:center;position:relative;background:#20261b;border-radius:38px;padding:11px;box-shadow:0 30px 60px -30px rgba(42,49,34,.6),inset 0 0 0 2px rgba(255,255,255,.06);}
+    .phone::before{content:"";position:absolute;top:88px;left:-3px;width:3px;height:54px;background:#20261b;border-radius:3px 0 0 3px;}
+    .phone::after{content:"";position:absolute;top:150px;right:-3px;width:3px;height:78px;background:#20261b;border-radius:0 3px 3px 0;}
+    .phone .schirm{position:relative;border-radius:28px;overflow:hidden;background:#000;aspect-ratio:1000/2000;}
+    .phone .schirm::before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:74px;height:20px;background:#20261b;border-radius:12px;z-index:3;}
+    .phone .schirm img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
+    .phone-cap h2{font-size:clamp(26px,4vw,38px);}
+    .phone-cap p{margin-top:1.1rem;color:var(--text-soft);font-size:18px;}
+    .stat{margin-top:1.4rem;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--sage);border-radius:14px;padding:1rem 1.2rem;font-size:15px;color:var(--text-soft);}
+    .stat b{color:var(--ink);}
+
+    /* Features */
+    .feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem;}
+    .feat{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;display:flex;gap:.9rem;align-items:flex-start;}
+    .feat svg{color:var(--clay);flex:none;margin-top:2px;}
+    .feat b{font-family:var(--serif);font-size:18px;color:var(--ink);display:block;margin-bottom:.2rem;}
+    .feat span{font-size:14.5px;color:var(--text-soft);}
+    .cta-row{text-align:center;margin-top:2.4rem;}
+
+    /* Value / need / price cards */
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(24px,3.4vw,38px);margin-top:1.6rem;}
+    .card h2{font-size:clamp(24px,3.4vw,34px);}
+    .card p{margin-top:1rem;color:var(--text);}
+    .need-list{list-style:none;margin-top:1.2rem;display:flex;flex-direction:column;gap:.8rem;}
+    .need-list li{display:flex;gap:.7em;align-items:flex-start;font-size:16px;}
+    .need-list svg{color:var(--sage);flex:none;margin-top:4px;}
+    .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;}
+    .price{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center;}
+    .price b{font-family:var(--serif);font-size:19px;color:var(--ink);display:block;}
+    .price .amt{font-family:var(--serif);font-size:28px;color:var(--clay);margin:.4rem 0;}
+    .price small{color:var(--text-soft);font-size:13px;display:block;}
+    .price.feat-price{border-color:var(--sage);box-shadow:var(--shadow-l);}
+
+    /* Lechcode Buchungsband (Lechcode-Farben hartkodiert, cookiefrei) */
+    .lcbook{background:#16130c;color:#f3ece0;border-radius:var(--radius-lg);padding:clamp(28px,4vw,48px);text-align:center;position:relative;overflow:hidden;margin-top:2rem;}
+    .lcbook .lcwave{position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#e8923f,#e7b964,#e8923f);opacity:.8;}
+    .lcbook h2{color:#fff;font-size:clamp(24px,3.4vw,34px);}
+    .lcbook p{color:#d8cdbb;margin-top:.9rem;max-width:52ch;margin-inline:auto;}
+    .lcbook .lcbtn{display:inline-flex;align-items:center;gap:.5em;margin-top:1.6rem;background:#e8923f;color:#16130c;font-weight:700;font-size:17px;padding:.9em 1.7em;border-radius:var(--pill);transition:transform .25s var(--ease),background .25s var(--ease);}
+    .lcbook .lcbtn:hover{background:#e7b964;transform:translateY(-2px);}
+    .lcbook .lchint{margin-top:.9rem;font-size:13px;color:#a99a80;}
+
+    .lc-footer{background:var(--forest-deep);color:var(--bone-dim);text-align:center;padding:clamp(30px,5vw,50px) 0;font-size:14px;}
+    .lc-footer .fscript{font-family:var(--script);font-size:26px;color:var(--cream);}
+    .lc-footer a{color:var(--sage-light);}
+    .lc-footer p{margin-top:.6rem;}
+
+    @media (max-width:760px){
+      .phone-grid{grid-template-columns:1fr;}
+      .feat-grid,.prices{grid-template-columns:1fr;}
+    }
+    @media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important;}}
+  </style>
+</head>
+<body>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="wrap">
+      <div class="brand-line">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 15.5c0 5-.7 12-1 16.5"/><path d="M20 16c-2.2-4.2-7.2-8-11.4-5.8-3 1.6-2.4 6 .6 8.2 2.8 2 7.8 2.2 10.8.9"/><path d="M20 16c2.2-4.2 7.2-8 11.4-5.8 3 1.6 2.4 6-.6 8.2-2.8 2-7.8 2.2-10.8.9"/><path d="M20 21c-1.8 3.2-5.6 6.4-9 5.2-2.4-.9-2-4.2 0-6.1 1.9-1.7 6.2-2 9-1.1"/><path d="M20 21c1.8 3.2 5.6 6.4 9 5.2 2.4-.9 2-4.2 0-6.1-1.9-1.7-6.2-2-9-1.1"/><path d="M20 14c-.4-1.6-1.4-2.6-2.8-3M20 14c.4-1.6 1.4-2.6 2.8-3"/>
+        </svg>
+        <b>Inner Garden</b>
+      </div>
+      <h1>Hallo Juli — wir haben dir <em>etwas mitgebracht.</em></h1>
+      <p class="lead">Du hast bisher keine eigene Website — nur deinen wunderschönen Online-Auftritt. Also haben wir dir eine gebaut. Ganz unverbindlich, als kleines Geschenk, damit du einmal siehst, wie sich <strong>Inner Garden</strong> als echte Website anfühlen könnte.</p>
+      <p class="sig">— Lenny &amp; Michi von Lechcode</p>
+    </div>
+  </section>
+
+  <!-- PHONE -->
+  <section class="phone-sec">
+    <div class="wrap">
+      <div class="phone-grid">
+        <div class="phone">
+          <div class="schirm">
+            <img src="assets/vorschau-phone.jpg" width="1000" height="2000" alt="Vorschau der neuen Inner-Garden-Website auf dem Smartphone" loading="lazy">
+          </div>
+        </div>
+        <div class="phone-cap">
+          <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>So sieht sie aus</span>
+          <h2>Deine Marke — auf jedem Handy zu Hause</h2>
+          <p>Mit deiner Schreibschrift, deinem Claim „Alles was du brauchst, ist in dir." und deinen Fotos. Alles reagiert flüssig auf jede Bildschirmgröße.</p>
+          <div class="stat">Über <b>60 % aller Website-Besuche</b> kommen heute vom Smartphone (StatCounter) — genau dort entscheidet sich der erste Eindruck.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Das steckt drin</span>
+      <h2 style="font-size:clamp(26px,4vw,38px);margin-top:.5rem;">Mehr als hübsch — durchdacht</h2>
+      <div class="feat-grid">
+        <div class="feat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3C7 8 7 13 12 21 17 13 17 8 12 3z"/></svg><div><b>Deine echte Marke</b><span>Schreibschrift-Wortmarke, Schmetterling, dein Claim und deine Fotos — nicht von der Stange.</span></div></div>
+        <div class="feat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zM12 19v3"/></svg><div><b>Ein echtes Zuhause</b><span>YouTube, Kurse und dein Kartenset an einem Ort — Besucher finden sofort den nächsten Schritt.</span></div></div>
+        <div class="feat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div><b>Ohne Cookies, ohne Tracking</b><span>Schriften lokal eingebunden, keine Google-Verbindung — kein Cookie-Banner nötig, DSGVO-freundlich.</span></div></div>
+        <div class="feat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg><div><b>Schnell &amp; leicht</b><span>Eine einzige Datei, keine schweren Baukasten-Skripte — lädt zügig, auch bei mobilem Netz.</span></div></div>
+        <div class="feat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 2"/></svg><div><b>Sorgfältig formuliert</b><span>Warme Du-Ansprache, kein Fachjargon — und bewusst ohne Heilversprechen (rechtlich sauber).</span></div></div>
+        <div class="feat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V4s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg><div><b>Barrierefrei gedacht</b><span>Gute Kontraste, Tastatur-Bedienung, ruhige Animationen — für wirklich alle Besucher.</span></div></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="index.html">Deine neue Seite ansehen <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE -->
+  <section style="background:var(--cream-2);">
+    <div class="wrap">
+      <div class="card" style="margin-top:0;">
+        <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Was das für dich heißt</span>
+        <h2 style="margin-top:.5rem;">In Tagen, nicht in Monaten</h2>
+        <p>Eine Website in dieser Qualität kostet bei klassischen Agenturen meist vierstellig und dauert Wochen bis Monate — jede spätere Änderung extra. Wir bauen anders: schnell, fair und persönlich. Und weil deine Seite ohne Baukasten läuft, sparst du sein monatliches Abo gleich mit.</p>
+        <p style="color:var(--text-soft);font-size:15px;margin-top:.8rem;">Diese Vorschau ist unverbindlich und gehört dir — ob du damit zu uns kommst oder nicht.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAS WIR BRAUCHEN -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Was wir noch von dir bräuchten</span>
+      <h2 style="font-size:clamp(24px,3.4vw,34px);margin-top:.5rem;">Damit aus der Vorschau deine echte Seite wird</h2>
+      <ul class="need-list">
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><span><strong>Deine Fotos &amp; Bildrechte.</strong> Wir haben für die Vorschau deine öffentlichen Fotos genutzt. Für den Live-Betrieb bräuchten wir kurz dein Okay bzw. wer sie fotografiert hat — oder wir setzen deine Wunschbilder ein.</span></li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><span><strong>Impressum &amp; Datenschutz.</strong> Deine Angaben für rechtssichere, echte Rechtsseiten (in der Vorschau nur Platzhalter).</span></li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><span><strong>Ein kurzer Faktencheck.</strong> Stimmt „Diplom-Psychologin", passen die Kurspreise, magst du eine Wunsch-E-Mail-Adresse? Kleinigkeiten, die wir gemeinsam glattziehen.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PREISE -->
+  <section style="background:var(--cream-2);">
+    <div class="wrap">
+      <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Wenn du magst</span>
+      <h2 style="font-size:clamp(24px,3.4vw,34px);margin-top:.5rem;">Faire, ehrliche Pakete</h2>
+      <div class="prices">
+        <div class="price"><b>Starter</b><span class="amt">690 €</span><small>einmalig + 19 €/Monat<br>One-Pager wie diese Vorschau</small></div>
+        <div class="price feat-price"><b>Praxis</b><span class="amt">1.200 €</span><small>einmalig + 29 €/Monat<br>mehrseitig, mit Kurs-Unterseiten</small></div>
+        <div class="price"><b>Premium</b><span class="amt">ab 1.900 €</span><small>+ 39 €/Monat<br>voller Ausbau &amp; Extras</small></div>
+      </div>
+      <p style="text-align:center;color:var(--text-soft);font-size:14px;margin-top:1.2rem;">Pflege monatlich kündbar. Umzug deiner Domain innergarden.de inklusive — deine E-Mails bleiben unangetastet.</p>
+    </div>
+  </section>
+
+  <!-- BUCHUNG (cookiefrei, Lechcode-Farben) -->
+  <section>
+    <div class="wrap">
+      <div class="lcbook">
+        <h2>Lust auf ein kurzes Gespräch, Juli?</h2>
+        <p>Ganz unverbindlich, etwa 30 Minuten — wir zeigen dir die Seite in Ruhe und du erzählst uns, was dir wichtig ist. Kein Druck, keine Verpflichtung.</p>
+        <a class="lcbtn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1vusFYCV6O45i109a0J5ruEFtWCT7iFsq5t4Mb2KvQmNhdkMtlddml9dx5V2jButjV2SUGapFg?gv=true" target="_blank" rel="noopener noreferrer">Termin aussuchen →</a>
+        <p class="lchint">Öffnet unseren Kalender in einem neuen Tab — diese Seite bleibt cookiefrei.</p>
+        <span class="lcwave" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="fscript">Inner Garden</div>
+      <p>Unverbindliche Design-Vorschau · handgemacht von <strong style="color:var(--cream);">Lechcode</strong>, Landsberg am Lech</p>
+      <p>Noch nicht öffentlich · <code>noindex</code> · Kontakt: <a href="mailto:info@lechcode.de">info@lechcode.de</a></p>
+    </div>
+  </footer>
+</body>
+</html>

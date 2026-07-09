@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<!--
+  ╔══════════════════════════════════════════════════════════════════════╗
+  ║  INNER GARDEN · Juli (Juliane Dörk) · Yoga · Meditation · Selbstfürsorge ║
+  ║  Lechcode-DEMO (unbeauftragt) · Juli weiß NICHTS von dieser Seite.      ║
+  ║  Single-File, kein Build. Stil „Innerer Garten": warmes Creme, Garten-  ║
+  ║  grün, Blüte & Honig — botanisch-editorial, Custom-SVG statt Fotos.     ║
+  ╠══════════════════════════════════════════════════════════════════════╣
+  ║  ⚠ DEMO — noindex aktiv. Texte NEU geschrieben aus INVENTAR.md          ║
+  ║    (keine Formulierungen der Auftritte kopiert). Nur belegte Fakten,    ║
+  ║    nichts erfunden; unbestätigte Reichweite-Zahlen bewusst weggelassen. ║
+  ║    Keine Fotos zugänglich → botanische SVG-Welt + Foto-Slots.           ║
+  ║    Rechtsseiten = Platzhalter. HWG-sicher (keine Heilversprechen).      ║
+  ╚══════════════════════════════════════════════════════════════════════╝
+-->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');if(location.search.indexOf('foto')>-1)document.documentElement.classList.add('foto');</script>
+  <!-- ENTFERNEN sobald Impressum+Datenschutz live & von Juli freigegeben (auf ALLEN Seiten gleichzeitig) -->
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Yoga &amp; Meditation online | Inner Garden – Juli</title>
+  <meta name="description" content="Sanfte Meditationen, Yin Yoga und Selbstfürsorge – psychologisch fundiert von Juli (Dipl.-Psychologin). Komm zur Ruhe und blühe auf. 100 % online, in deinem Tempo. Kostenlos starten." />
+  <meta property="og:title" content="Inner Garden – Yoga &amp; Meditation mit Juli" />
+  <meta property="og:description" content="Komm an – bei dir selbst. Sanfte Meditation, Yin Yoga und Selbstfürsorge, psychologisch fundiert. Online, in deinem Tempo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <!-- DEMO: OG zeigt auf die Vorschau-URL, damit WhatsApp-/Social-Previews laden. Bei Go-Live auf innergarden.de umstellen. -->
+  <meta property="og:url" content="https://lechcode.github.io/inner-garden-vorschau/" />
+  <meta property="og:image" content="https://lechcode.github.io/inner-garden-vorschau/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="theme-color" content="#F5EFE4" />
+  <!-- Favicon: botanische Wortmarke „inner garden" (Inline-SVG-Data-URI, kein externer Request) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23F5EFE4'/%3E%3Cpath d='M16 26V13' stroke='%237C8A66' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M16 16c-4 0-6-2-6-6 4 0 6 2 6 6z' fill='%237C8A66'/%3E%3Cpath d='M16 14c4 0 6-2 6-6-4 0-6 2-6 6z' fill='%23A9B792'/%3E%3Ccircle cx='16' cy='9' r='2.4' fill='%23C4883B'/%3E%3C/svg%3E" />
+  <!-- Schriften lokal gehostet (DSGVO: keine Verbindung zu Google) -->
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader-600.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/figtree-400.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/greatvibes-400.woff2" crossorigin>
+  <!-- Hero-Porträt vorladen (LCP) -->
+  <link rel="preload" as="image" href="assets/hero-juli-620.jpg" imagesrcset="assets/hero-juli-410.jpg 410w, assets/hero-juli-620.jpg 620w, assets/hero-juli-820.jpg 820w" imagesizes="(max-width:940px) 256px, 410px" fetchpriority="high">
+
+  <!-- JSON-LD: nur sichtbare, belegte Angaben. Kein AggregateRating (self-serving). Keine Straße/Telefon (Privatsphäre, rein online). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Inner Garden – Yoga & Meditation mit Juli",
+    "description": "Sanfte Meditation, Yin Yoga und psychologisch fundierte Selbstfürsorge – online, in deinem Tempo. Von Juliane Dörk, Diplom-Psychologin sowie Yoga- und Meditationslehrerin.",
+    "url": "https://lechcode.github.io/inner-garden-vorschau/",
+    "image": "https://lechcode.github.io/inner-garden-vorschau/assets/og.jpg",
+    "email": "hello@innergarden.de",
+    "priceRange": "€44–66",
+    "areaServed": [
+      { "@type": "Country", "name": "Deutschland" },
+      { "@type": "VirtualLocation", "name": "Online" }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Schwielowsee",
+      "addressRegion": "Brandenburg",
+      "addressCountry": "DE"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Juliane Dörk",
+      "jobTitle": "Diplom-Psychologin, Yoga- & Meditationslehrerin"
+    },
+    "knowsAbout": ["Yin Yoga","Geführte Meditation","Yoga Nidra","Selbstfürsorge","Nervensystem-Regulation","Achtsamkeit"],
+    "sameAs": [
+      "https://www.youtube.com/@InnerGardenYoga",
+      "https://www.instagram.com/innergarden_/",
+      "https://www.facebook.com/inner.garden.yoga/",
+      "https://www.udemy.com/user/inner-garden/"
+    ]
+  }
+  </script>
+
+  <style>
+  /* ================================================================
+     1 · TOKENS — „Innerer Garten": Creme · Gartengrün · Blüte · Honig
+     ================================================================ */
+  :root{
+    --cream:#F5EFE4; --cream-2:#EFE7D8; --paper:#FBF7EF; --white:#ffffff;
+    --ink:#2A3122;            /* Headlines dunkelst */
+    --text:#3C4433;          /* Fließtext */
+    --text-soft:#5E6B4B;     /* Sekundär / Eyebrow auf hell */
+    --forest:#313A2A; --forest-deep:#262E1F;  /* dunkle Flächen / Footer */
+    --sage:#7C8A66; --sage-deep:#5E6B4B; --sage-soft:#E2E6D6; --sage-light:#AAB792;
+    --clay:#A9542F; --clay-deep:#8E4426; --clay-soft:#F0DED3;
+    --blossom:#D8A08C; --blossom-soft:#F2DFD7; --rose-deep:#9E5040;  /* lesbarer Warm-Akzent (AA auf Creme/Paper) */
+    --honey:#C4883B; --honey-soft:#ECD9B4;
+    --bone:#E9E4D6; --bone-dim:#C3BCA8;       /* Text auf dunkel */
+
+    --line:rgba(42,49,34,.12); --line-2:rgba(42,49,34,.20);
+    --line-d:rgba(245,239,228,.16);
+
+    --serif:"Newsreader","Newsreader Fallback",Georgia,"Times New Roman",serif;
+    --sans:"Figtree","Figtree Fallback",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+    --script:"Great Vibes","Snell Roundhand","Segoe Script",cursive;  /* nur Wortmarke */
+
+    --radius:18px; --radius-lg:26px; --radius-sm:12px; --pill:999px;
+    --nav-h:70px;
+
+    --step--1:clamp(13px, 0.3vw + 12.2px, 14px);
+    --step-0:clamp(16px, 0.4vw + 15px, 17px);
+    --step-1:clamp(18px, 0.6vw + 16.4px, 20px);
+    --step-2:clamp(21px, 1.1vw + 18px, 26px);
+    --step-3:clamp(25px, 2vw + 19px, 34px);
+    --step-4:clamp(30px, 3.6vw + 18px, 50px);
+    --step-5:clamp(36px, 6vw + 14px, 74px);
+
+    --lh-tight:1.07; --lh-snug:1.16; --lh-body:1.65; --lh-relaxed:1.75;
+    --ls-display:-.018em; --ls-h2:-.012em; --ls-label:.16em;
+
+    --space-2:clamp(14px, 1.6vw, 18px);
+    --space-3:clamp(20px, 2.4vw, 26px);
+    --space-4:clamp(30px, 3.6vw, 42px);
+    --space-5:clamp(44px, 5.5vw, 66px);
+    --space-6:clamp(60px, 9vw, 120px);
+
+    --shadow-s:0 2px 6px -3px rgba(42,49,34,.18), 0 12px 28px -18px rgba(42,49,34,.22);
+    --shadow-l:inset 0 1px 0 rgba(255,255,255,.7), 0 3px 8px -4px rgba(42,49,34,.16), 0 28px 54px -30px rgba(42,49,34,.30);
+    --ease:cubic-bezier(.22,.61,.36,1);
+    --focus:0 0 0 3px rgba(169,84,47,.45);
+    --focus-d:0 0 0 3px rgba(170,183,146,.7);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 14px);-webkit-text-size-adjust:100%;}
+  body{background:var(--cream);color:var(--text);font-family:var(--sans);font-size:var(--step-0);line-height:var(--lh-body);-webkit-font-smoothing:antialiased;overflow-x:clip;}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:var(--lh-snug);letter-spacing:var(--ls-h2);color:var(--ink);text-wrap:balance;}
+  a{color:inherit;text-decoration:none;}
+  img,svg{display:block;max-width:100%;}
+  strong{font-weight:600;color:var(--ink);}
+  em{font-style:italic;}
+  ::selection{background:rgba(169,84,47,.18);}
+  :focus-visible{outline:none;box-shadow:var(--focus);border-radius:6px;}
+
+  .wrap{width:min(1140px,92vw);margin-inline:auto;}
+  .wrap-narrow{width:min(760px,92vw);margin-inline:auto;}
+  section{padding-block:var(--space-6);position:relative;}
+  .eyebrow{font-family:var(--sans);font-weight:600;font-size:var(--step--1);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--sage-deep);display:inline-flex;align-items:center;gap:.6em;}
+  .eyebrow svg{color:var(--sage);flex:none;}
+  .sec-head{max-width:52ch;margin-bottom:var(--space-4);}
+  .sec-head h2{font-size:var(--step-4);margin-top:.5rem;}
+  .sec-head p{margin-top:1rem;color:var(--text-soft);font-size:var(--step-1);}
+  .center{text-align:center;margin-inline:auto;}
+  .center.sec-head{margin-inline:auto;}
+
+  /* skip link */
+  .skip{position:absolute;left:14px;top:-60px;z-index:200;background:var(--forest);color:var(--cream);
+    padding:.7em 1.1em;border-radius:var(--radius-sm);font-weight:600;font-size:var(--step--1);transition:top .2s var(--ease);}
+  .skip:focus{top:14px;}
+
+  /* ================================================================
+     2 · BUTTONS
+     ================================================================ */
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--sans);font-weight:600;font-size:var(--step-0);
+    padding:.85em 1.4em;border-radius:var(--pill);cursor:pointer;border:1.5px solid transparent;
+    transition:transform .25s var(--ease),background .25s var(--ease),box-shadow .25s var(--ease),color .25s var(--ease);white-space:nowrap;}
+  .btn .arr{transition:transform .25s var(--ease);}
+  .btn:hover .arr{transform:translateX(4px);}
+  .btn-primary{background:var(--clay);color:#fff;box-shadow:0 10px 22px -12px rgba(169,84,47,.75);}
+  .btn-primary:hover{background:var(--clay-deep);transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-2);}
+  .btn-ghost:hover{border-color:var(--sage);background:var(--sage-soft);transform:translateY(-2px);}
+  .btn-on-dark{background:var(--cream);color:var(--forest-deep);}
+  .btn-on-dark:hover{background:#fff;transform:translateY(-2px);}
+  .btn-ghost-dark{background:transparent;color:var(--cream);border-color:var(--line-d);}
+  .btn-ghost-dark:hover{border-color:var(--sage-light);background:rgba(245,239,228,.08);}
+
+  /* ================================================================
+     3 · NAV
+     ================================================================ */
+  .site-header{position:fixed;inset:0 0 auto 0;height:var(--nav-h);z-index:100;display:flex;align-items:center;
+    transition:background .3s var(--ease),box-shadow .3s var(--ease),backdrop-filter .3s var(--ease);}
+  .site-header.scrolled{background:rgba(245,239,228,.82);backdrop-filter:blur(12px) saturate(1.1);box-shadow:0 1px 0 var(--line);}
+  .nav{display:flex;align-items:center;justify-content:space-between;width:min(1200px,94vw);margin-inline:auto;}
+  .brand{display:inline-flex;align-items:center;gap:.5em;color:var(--ink);}
+  .brand b{font-family:var(--script);font-weight:400;font-size:31px;line-height:.9;letter-spacing:.01em;display:block;}
+  .brand .brand-sub{font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage-deep);font-weight:600;display:block;margin-top:1px;}
+  .brand-mark{width:32px;height:32px;flex:none;}
+  .nav-links{display:flex;align-items:center;gap:clamp(14px,2vw,30px);}
+  .nav-links a.navlink{font-weight:500;font-size:var(--step-0);color:var(--text);position:relative;padding:.3em 0;}
+  .nav-links a.navlink::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1.5px;background:var(--clay);transition:width .25s var(--ease);}
+  .nav-links a.navlink:hover{color:var(--ink);}
+  .nav-links a.navlink:hover::after{width:100%;}
+  .nav-cta{display:inline-flex;}
+  .burger{display:none;width:48px;height:48px;border:none;background:transparent;cursor:pointer;flex-direction:column;justify-content:center;gap:5px;padding:12px;}
+  .burger span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s var(--ease),opacity .2s var(--ease);}
+
+  /* ================================================================
+     4 · HERO
+     ================================================================ */
+  .hero{padding-top:calc(var(--nav-h) + var(--space-5));padding-bottom:var(--space-5);position:relative;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-2;
+    background:
+      radial-gradient(120% 90% at 88% 8%, var(--honey-soft) 0%, rgba(236,217,180,0) 46%),
+      radial-gradient(120% 100% at 8% 100%, var(--sage-soft) 0%, rgba(226,230,214,0) 52%);}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,68px);align-items:center;}
+  .hero-inner{max-width:36rem;}
+  .hero h1{font-size:var(--step-5);letter-spacing:var(--ls-display);line-height:var(--lh-tight);margin:.5rem 0 0;}
+  .hero h1 em{color:var(--clay);font-weight:600;}
+  .hero-sub{margin-top:1.4rem;font-size:var(--step-2);color:var(--text);line-height:var(--lh-relaxed);max-width:32rem;}
+  .hero-cta{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.8rem;}
+  .hero-meta{margin-top:1.7rem;display:flex;align-items:center;gap:.7em;color:var(--text-soft);font-size:var(--step--1);}
+  .hero-meta svg{color:var(--sage);flex:none;}
+
+  /* botanische Hero-Szene (Custom-SVG im gerahmten Bogen) */
+  .hero-figure{position:relative;justify-self:center;width:100%;max-width:410px;}
+  .hero-arch{position:relative;border-radius:210px 210px 26px 26px;overflow:hidden;background:linear-gradient(180deg,#FBF7EF 0%,#F7EFDF 46%,#EEF0E1 100%);
+    box-shadow:var(--shadow-l);border:1px solid var(--line);aspect-ratio:4/5;}
+  .hero-arch svg,.hero-arch picture,.hero-arch img{width:100%;height:100%;display:block;}
+  .hero-arch img{object-fit:cover;object-position:50% 26%;}
+  .hero-figure .leaf-badge{position:absolute;left:-16px;bottom:30px;background:var(--paper);border-radius:16px;padding:.7em .95em;
+    display:flex;align-items:center;gap:.6em;box-shadow:var(--shadow-s);border:1px solid var(--line);}
+  .hero-figure .leaf-badge b{font-family:var(--serif);font-size:15px;color:var(--ink);display:block;line-height:1.15;}
+  .hero-figure .leaf-badge span{font-size:12px;color:var(--text-soft);display:block;}
+  .hero-figure .leaf-badge .ic{width:30px;height:30px;flex:none;color:var(--clay);}
+  .hero-figure .glow{position:absolute;inset:-9% -8% -11% -8%;z-index:-1;border-radius:50%;
+    background:radial-gradient(closest-side,rgba(196,136,59,.16),rgba(196,136,59,0) 70%);}
+
+  /* ================================================================
+     5 · VERTRAUENSLEISTE
+     ================================================================ */
+  .trust{padding-block:0;margin-top:calc(-1 * var(--space-3));}
+  .trust-inner{background:var(--forest);border-radius:var(--radius-lg);padding:clamp(20px,3vw,30px) clamp(18px,3vw,38px);
+    display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,26px);box-shadow:var(--shadow-s);}
+  .trust-item{display:flex;align-items:flex-start;gap:.7em;color:var(--bone);}
+  .trust-item svg{color:var(--sage-light);flex:none;margin-top:2px;}
+  .trust-item b{display:block;font-family:var(--serif);font-weight:600;color:var(--cream);font-size:var(--step-1);line-height:1.2;}
+  .trust-item span{font-size:var(--step--1);color:var(--bone-dim);}
+
+  /* ================================================================
+     6 · DER WEG — Ankommen · Atmen · Aufblühen
+     ================================================================ */
+  .weg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,34px);margin-top:var(--space-2);}
+  .weg-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(24px,3vw,34px);
+    position:relative;transition:transform .3s var(--ease),box-shadow .3s var(--ease);}
+  .weg-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-l);}
+  .weg-num{font-family:var(--serif);font-style:italic;font-size:var(--step-1);color:var(--rose-deep);}
+  .weg-ic{width:52px;height:52px;margin:.4rem 0 1.1rem;color:var(--sage);}
+  .weg-card h3{font-size:var(--step-3);margin-bottom:.6rem;}
+  .weg-card p{color:var(--text-soft);font-size:var(--step-0);}
+  .weg-thread{display:flex;align-items:center;justify-content:center;color:var(--sage);margin-bottom:var(--space-2);}
+
+  /* ================================================================
+     7 · FUNDSTÜCK-BÜHNE
+     ================================================================ */
+  .fundstueck{background:
+      radial-gradient(90% 120% at 15% 0%, var(--blossom-soft) 0%, rgba(242,223,215,0) 55%),
+      var(--cream-2);}
+  .fund-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(28px,5vw,62px);align-items:center;}
+  .fund-figure{max-width:400px;width:100%;justify-self:center;}
+  .fund-frame{aspect-ratio:4/5;border-radius:200px 200px 22px 22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-l);}
+  .fund-frame picture,.fund-frame img{width:100%;height:100%;object-fit:cover;display:block;}
+  .fund-quote{text-align:left;max-width:28ch;}
+  .fund-quote .mark{color:var(--blossom);margin-bottom:.4rem;}
+  .fund-quote blockquote{font-family:var(--serif);font-style:italic;font-weight:600;font-size:var(--step-4);line-height:1.28;color:var(--ink);letter-spacing:-.01em;}
+  .fund-quote blockquote em{color:var(--clay);font-style:italic;}
+  .fund-quote cite{display:block;margin-top:1.4rem;font-style:normal;font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;color:var(--sage-deep);font-weight:600;}
+
+  /* ================================================================
+     8 · ANGEBOTE
+     ================================================================ */
+  .ang-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,26px);}
+  .ang-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(22px,2.6vw,30px);
+    display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease);}
+  .ang-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-l);border-color:var(--sage);}
+  .ang-ic{width:46px;height:46px;color:var(--clay);margin-bottom:1rem;}
+  .ang-card .anliegen{font-family:var(--serif);font-style:italic;color:var(--rose-deep);font-size:var(--step-0);margin-bottom:.3rem;}
+  .ang-card h3{font-size:var(--step-2);margin-bottom:.6rem;}
+  .ang-card p{color:var(--text-soft);font-size:var(--step-0);flex:1;}
+  .ang-card .ang-link{margin-top:1.2rem;font-weight:600;color:var(--clay);display:inline-flex;align-items:center;gap:.4em;font-size:var(--step-0);}
+  .ang-card .ang-link .arr{transition:transform .25s var(--ease);}
+  .ang-card:hover .ang-link .arr{transform:translateX(4px);}
+
+  /* ================================================================
+     9 · KURSE
+     ================================================================ */
+  .kurse{background:var(--cream-2);}
+  .kurs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,26px);}
+  .kurs-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s var(--ease);}
+  .kurs-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-l);}
+  .kurs-top{padding:clamp(20px,2.4vw,26px) clamp(20px,2.4vw,26px) 0;}
+  .kurs-ic{width:52px;height:52px;display:block;}
+  .kurs-body{padding:clamp(20px,2.4vw,26px);display:flex;flex-direction:column;flex:1;}
+  .kurs-body h3{font-size:var(--step-2);margin-bottom:.5rem;}
+  .kurs-body p{color:var(--text-soft);font-size:var(--step--1);flex:1;line-height:1.6;}
+  .kurs-meta{display:flex;align-items:baseline;justify-content:space-between;margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--line);}
+  .kurs-price{font-family:var(--serif);font-size:var(--step-2);color:var(--ink);}
+  .kurs-price s{color:var(--text-soft);font-size:var(--step--1);margin-right:.4em;font-family:var(--sans);}
+  .kurs-price small{display:block;font-family:var(--sans);font-size:11px;color:var(--sage-deep);letter-spacing:.04em;font-weight:600;}
+  .kurs-band{height:7px;background:linear-gradient(90deg,var(--sage),var(--honey),var(--blossom));}
+  .kurs-foot{text-align:center;margin-top:var(--space-4);color:var(--text-soft);font-size:var(--step--1);}
+  .kurs-foot a{color:var(--clay-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--blossom);}
+
+  /* ================================================================
+     10 · ÜBER MICH
+     ================================================================ */
+  .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,64px);align-items:center;}
+  .about-figure{position:relative;max-width:360px;width:100%;justify-self:center;}
+  .about-photo{aspect-ratio:4/5;border-radius:200px 200px 22px 22px;overflow:hidden;position:relative;
+    background:linear-gradient(165deg,#EFE7D5,#E2E6D6 60%,#F0DED3);border:1px solid var(--line);box-shadow:var(--shadow-l);}
+  .about-photo picture,.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;}
+  .about-body h2{font-size:var(--step-4);margin:.6rem 0 0;}
+  .about-body p{margin-top:1.1rem;color:var(--text);font-size:var(--step-1);}
+  .about-body p.small{font-size:var(--step-0);color:var(--text-soft);}
+  .quals{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.6rem;}
+  .qual{display:inline-flex;align-items:center;gap:.45em;background:var(--sage-soft);color:var(--forest);border-radius:var(--pill);
+    padding:.5em .95em;font-size:var(--step--1);font-weight:600;}
+  .qual svg{color:var(--sage-deep);flex:none;}
+  .about-pull{margin-top:1.9rem;padding-left:1.2rem;border-left:3px solid var(--blossom);}
+  .about-pull p{font-family:var(--serif);font-style:italic;font-size:var(--step-2);color:var(--ink);margin:0;line-height:1.4;}
+  .about-pull cite{display:block;margin-top:.6rem;font-style:normal;font-size:var(--step--1);color:var(--text-soft);}
+
+  /* AUTORIN & BUCH */
+  .autorin{background:var(--cream-2);}
+  .autorin-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,5vw,64px);align-items:center;}
+  .autorin-figure{max-width:400px;width:100%;justify-self:center;}
+  .autorin-photo{aspect-ratio:4/5;border-radius:22px 22px 200px 200px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-l);}
+  .autorin-photo picture,.autorin-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;}
+  .autorin-body h2{font-size:var(--step-4);margin:.5rem 0 0;}
+  .autorin-body p{margin-top:1.1rem;color:var(--text);font-size:var(--step-1);}
+  .buch-card{display:flex;gap:1.1rem;align-items:center;margin-top:1.8rem;background:var(--paper);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow-s);}
+  .buch-card img{width:78px;height:auto;border-radius:6px;flex:none;box-shadow:0 6px 16px -8px rgba(42,49,34,.5);}
+  .buch-card b{font-family:var(--serif);font-size:var(--step-1);color:var(--ink);display:block;line-height:1.2;}
+  .buch-card span{font-size:var(--step--1);color:var(--text-soft);display:block;margin-top:.25rem;}
+  .buch-card .allegria{margin-top:.4rem;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-deep);font-weight:600;}
+
+  /* MOOD-BAND (Botschaft über Foto, Text in lesbarer Karte) */
+  .mood{position:relative;min-height:clamp(360px,52vh,520px);display:grid;align-items:center;overflow:hidden;padding-block:var(--space-4);}
+  .mood-bg{position:absolute;inset:0;z-index:0;}
+  .mood-bg img{width:100%;height:100%;object-fit:cover;object-position:22% 42%;display:block;}
+  .mood::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(42,49,34,.05) 0%,rgba(42,49,34,.02) 40%,rgba(42,49,34,.12) 100%);}
+  .mood .wrap{position:relative;z-index:2;width:min(1140px,92vw);}
+  .mood-card{background:rgba(251,247,239,.92);backdrop-filter:blur(3px);border:1px solid rgba(255,255,255,.6);border-radius:var(--radius-lg);
+    padding:clamp(26px,3.2vw,38px);max-width:420px;justify-self:end;box-shadow:var(--shadow-l);text-align:center;}
+  .mood-card .fly{color:var(--clay);margin-bottom:.6rem;}
+  .mood-line{font-family:var(--serif);font-size:var(--step-4);line-height:1.15;color:var(--ink);letter-spacing:-.01em;}
+  .mood-line em{font-style:italic;color:var(--clay);}
+  .mood-sub{display:block;margin-top:1rem;font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;color:var(--sage-deep);font-weight:600;}
+
+  /* ================================================================
+     11 · FÜR WEN
+     ================================================================ */
+  .fuerwen{background:var(--forest);color:var(--bone);}
+  .fuerwen h2{color:var(--cream);}
+  .fuerwen .eyebrow{color:var(--sage-light);}
+  .fuerwen .eyebrow svg{color:var(--sage-light);}
+  .fw-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);margin-top:var(--space-3);}
+  .fw-col h3{color:var(--cream);font-size:var(--step-2);margin-bottom:1.1rem;display:flex;align-items:center;gap:.5em;}
+  .fw-col h3 svg{flex:none;}
+  .fw-list{list-style:none;display:flex;flex-direction:column;gap:.9rem;}
+  .fw-list li{display:flex;align-items:flex-start;gap:.7em;font-size:var(--step-0);color:var(--bone);}
+  .fw-list li svg{flex:none;margin-top:4px;}
+  .fw-yes li svg{color:var(--sage-light);}
+  .fw-no li svg{color:var(--blossom);}
+  .fw-note{margin-top:var(--space-4);background:rgba(245,239,228,.06);border:1px solid var(--line-d);border-radius:var(--radius);
+    padding:clamp(18px,2.4vw,24px);font-size:var(--step--1);color:var(--bone-dim);line-height:1.65;}
+  .fw-note strong{color:var(--cream);}
+  .fw-note a{color:var(--sage-light);text-decoration:underline;text-underline-offset:2px;}
+
+  /* ================================================================
+     12 · SO FUNKTIONIERT'S
+     ================================================================ */
+  .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,36px);counter-reset:st;margin-top:var(--space-2);}
+  .step{position:relative;padding-top:1rem;}
+  .step .n{font-family:var(--serif);font-size:var(--step-4);color:var(--sage);line-height:1;}
+  .step h3{font-size:var(--step-2);margin:.7rem 0 .5rem;}
+  .step p{color:var(--text-soft);font-size:var(--step-0);}
+  .step .dur{display:inline-block;margin-top:.8rem;font-size:var(--step--1);color:var(--clay);font-weight:600;}
+
+  /* ================================================================
+     13 · FAQ
+     ================================================================ */
+  .faq-list{max-width:800px;margin-inline:auto;margin-top:var(--space-2);border-top:1px solid var(--line);}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item summary{list-style:none;cursor:pointer;padding:1.15rem 2.4rem 1.15rem 0;position:relative;font-family:var(--serif);
+    font-size:var(--step-1);color:var(--ink);font-weight:600;transition:color .2s var(--ease);}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary:hover{color:var(--clay);}
+  .faq-item summary::after{content:"";position:absolute;right:2px;top:50%;width:12px;height:12px;
+    border-right:2px solid var(--sage-deep);border-bottom:2px solid var(--sage-deep);transform:translateY(-70%) rotate(45deg);transition:transform .25s var(--ease);}
+  .faq-item[open] summary::after{transform:translateY(-30%) rotate(225deg);}
+  .faq-item .faq-a{padding:0 2rem 1.3rem 0;color:var(--text-soft);font-size:var(--step-0);line-height:var(--lh-relaxed);}
+
+  /* ================================================================
+     14 · KONTAKT
+     ================================================================ */
+  .kontakt{background:var(--cream-2);}
+  .kontakt-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,4vw,56px);align-items:start;}
+  .kontakt-info h2{font-size:var(--step-4);margin:.5rem 0 0;}
+  .kontakt-info p{margin-top:1rem;color:var(--text-soft);font-size:var(--step-1);}
+  .kontakt-lines{margin-top:1.7rem;display:flex;flex-direction:column;gap:1rem;}
+  .kontakt-line{display:flex;align-items:center;gap:.8em;font-size:var(--step-0);color:var(--text);}
+  .kontakt-line svg{color:var(--clay);flex:none;}
+  .kontakt-line a{border-bottom:1px solid var(--line-2);transition:border-color .2s var(--ease);}
+  .kontakt-line a:hover{border-color:var(--clay);}
+  .socials{display:flex;gap:.7rem;margin-top:1.7rem;}
+  .socials a{width:48px;height:48px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;
+    color:var(--forest);transition:transform .25s var(--ease),background .25s var(--ease),color .25s var(--ease);}
+  .socials a:hover{transform:translateY(-3px);background:var(--forest);color:var(--cream);}
+
+  .form-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(22px,3vw,34px);box-shadow:var(--shadow-s);}
+  .demo-flag{display:inline-flex;align-items:center;gap:.5em;background:var(--honey-soft);color:#7a5518;border-radius:var(--pill);
+    padding:.4em .85em;font-size:var(--step--1);font-weight:600;margin-bottom:1.2rem;}
+  .field{margin-bottom:1.1rem;}
+  .field label{display:block;font-size:var(--step--1);font-weight:600;color:var(--ink);margin-bottom:.4rem;}
+  .field input,.field select,.field textarea{width:100%;font-family:var(--sans);font-size:var(--step-0);color:var(--text);
+    background:var(--cream);border:1.5px solid var(--line-2);border-radius:var(--radius-sm);padding:.75em .9em;transition:border-color .2s var(--ease),box-shadow .2s var(--ease);}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 3px rgba(124,138,102,.22);}
+  .field textarea{resize:vertical;min-height:110px;}
+  .form-note{font-size:12px;color:var(--text-soft);margin-top:.3rem;line-height:1.5;}
+  .form-note a{color:var(--clay);text-decoration:underline;text-underline-offset:2px;}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+  .form-msg{display:none;margin-top:1rem;padding:1rem 1.1rem;border-radius:var(--radius-sm);font-size:var(--step-0);line-height:1.55;}
+  .form-msg.ok{display:block;background:var(--sage-soft);color:var(--forest);border:1px solid var(--sage);}
+
+  /* ================================================================
+     15 · FOOTER
+     ================================================================ */
+  .site-footer{background:var(--forest-deep);color:var(--bone-dim);padding-block:var(--space-5) var(--space-3);}
+  .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(26px,4vw,54px);padding-bottom:var(--space-4);border-bottom:1px solid var(--line-d);}
+  .footer-brand .brand{color:var(--cream);}
+  .footer-brand .brand .brand-sub{color:var(--sage-light);}
+  .footer-brand p{margin-top:1rem;font-size:var(--step--1);max-width:34ch;line-height:1.65;}
+  .footer-col h4{color:var(--cream);font-family:var(--sans);font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:1rem;}
+  .footer-col a{display:block;padding:.35em 0;font-size:var(--step-0);color:var(--bone-dim);transition:color .2s var(--ease);}
+  .footer-col a:hover{color:var(--cream);}
+  .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:var(--space-3);font-size:12px;align-items:center;}
+  .footer-bottom .legal-links{display:flex;gap:1.2rem;flex-wrap:wrap;}
+  .footer-bottom a:hover{color:var(--cream);}
+  .footprint{display:inline-flex;align-items:center;gap:.5em;}
+  .footprint svg{color:var(--sage-light);}
+  .demo-footnote{margin-top:1rem;font-size:11px;color:#9AA084;line-height:1.5;}
+
+  /* mobile sticky CTA */
+  .mobile-cta{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;gap:.6rem;padding:.7rem .9rem;
+    background:rgba(245,239,228,.9);backdrop-filter:blur(10px);border-top:1px solid var(--line);}
+  .mobile-cta .btn{flex:1;justify-content:center;padding:.8em 1em;min-height:48px;font-size:var(--step--1);}
+
+  /* ================================================================
+     16 · REVEAL / MOTION
+     ================================================================ */
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease);}
+  .js .reveal.in{opacity:1;transform:none;}
+  .foto .reveal{opacity:1 !important;transform:none !important;}
+
+  /* ================================================================
+     17 · RESPONSIVE
+     ================================================================ */
+  @media (max-width:940px){
+    .hero-grid{grid-template-columns:1fr;gap:clamp(30px,7vw,44px);}
+    .hero-figure{order:-1;max-width:256px;}
+    .hero-inner{max-width:none;}
+    .trust-inner{grid-template-columns:1fr 1fr;gap:20px;}
+    .about-grid{grid-template-columns:1fr;}
+    .about-figure{max-width:300px;order:-1;}
+    .fund-grid{grid-template-columns:1fr;gap:clamp(24px,6vw,38px);}
+    .fund-figure{order:-1;max-width:300px;}
+    .fund-quote{text-align:center;max-width:100%;}
+    .autorin-grid{grid-template-columns:1fr;gap:clamp(26px,6vw,40px);}
+    .autorin-figure{order:-1;max-width:300px;}
+    .mood-card{justify-self:center;max-width:520px;}
+    .mood-bg img{object-position:30% 42%;}
+    .kontakt-grid{grid-template-columns:1fr;}
+    .footer-top{grid-template-columns:1fr 1fr;}
+    .footer-brand{grid-column:1 / -1;}
+  }
+  @media (max-width:640px){
+    .nav-links{position:fixed;inset:0;background:var(--cream);flex-direction:column;justify-content:center;gap:1.6rem;
+      transform:translateX(100%);transition:transform .4s var(--ease);z-index:99;padding:2rem;}
+    .nav-links.open{transform:none;}
+    .nav-links a.navlink{font-family:var(--serif);font-size:var(--step-3);}
+    .nav-cta{margin-top:1rem;}
+    .burger{display:flex;position:relative;z-index:101;}
+    body.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    body.menu-open .burger span:nth-child(2){opacity:0;}
+    body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+    .weg-grid,.ang-grid,.kurs-grid,.steps-grid,.fw-grid{grid-template-columns:1fr;}
+    .trust-inner{grid-template-columns:1fr;text-align:left;}
+    .footer-top{grid-template-columns:1fr;}
+    .mobile-cta{display:flex;}
+    body{padding-bottom:70px;}
+    section{padding-block:var(--space-5);}
+  }
+  @media (max-width:400px){
+    .brand .brand-sub{display:none;}
+  }
+
+  /* reduced motion */
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important;}
+    .js .reveal{opacity:1 !important;transform:none !important;}
+  }
+
+  /* print — sauberer A4-Auszug (Angebote/Kontakt) */
+  @media print{
+    .site-header,.mobile-cta,.hero-figure,.burger,.nav-links,.nav-cta,.form-card,.socials{display:none !important;}
+    body{background:#fff;color:#000;}
+    section{padding-block:14px;}
+    *{box-shadow:none !important;}
+    a{color:#000;text-decoration:underline;}
+    .fuerwen,.trust-inner,.kurse,.kontakt,.fundstueck{background:#fff !important;color:#000 !important;}
+    .fuerwen h2,.fuerwen h3,.trust-item b,.trust-item span{color:#000 !important;}
+  }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" id="header">
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a class="brand" href="#top" aria-label="Inner Garden – Startseite">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" stroke="#7C8A66" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 15.5c0 5-.7 12-1 16.5"/>
+          <path d="M20 16c-2.2-4.2-7.2-8-11.4-5.8-3 1.6-2.4 6 .6 8.2 2.8 2 7.8 2.2 10.8.9"/>
+          <path d="M20 16c2.2-4.2 7.2-8 11.4-5.8 3 1.6 2.4 6-.6 8.2-2.8 2-7.8 2.2-10.8.9"/>
+          <path d="M20 21c-1.8 3.2-5.6 6.4-9 5.2-2.4-.9-2-4.2 0-6.1 1.9-1.7 6.2-2 9-1.1"/>
+          <path d="M20 21c1.8 3.2 5.6 6.4 9 5.2 2.4-.9 2-4.2 0-6.1-1.9-1.7-6.2-2-9-1.1"/>
+          <path d="M20 14c-.4-1.6-1.4-2.6-2.8-3M20 14c.4-1.6 1.4-2.6 2.8-3"/>
+        </svg>
+        <span><b>Inner Garden</b><span class="brand-sub">Yoga &amp; Meditation</span></span>
+      </a>
+      <div class="nav-links" id="navlinks">
+        <a class="navlink" href="#weg">Dein Weg</a>
+        <a class="navlink" href="#angebote">Angebote</a>
+        <a class="navlink" href="#kurse">Kurse</a>
+        <a class="navlink" href="#ueber">Über Juli</a>
+        <a class="navlink" href="#kontakt">Kontakt</a>
+        <a class="btn btn-primary nav-cta" href="https://www.youtube.com/@InnerGardenYoga" target="_blank" rel="noopener noreferrer">Kostenlos starten</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navlinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <span id="top"></span>
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-inner">
+            <span class="eyebrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>
+              Yoga · Meditation · Selbstfürsorge — online
+            </span>
+            <h1>Alles was du brauchst,<br>ist <em>in&nbsp;dir.</em></h1>
+            <p class="hero-sub">Sanfte Meditation, Yin Yoga und psychologisch fundierte Selbstfürsorge — mit Juli. Ich begleite dich dabei, dein Nervensystem zu beruhigen, loszulassen und wieder aufzublühen. In deinem Tempo, von überall.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="https://www.youtube.com/@InnerGardenYoga" target="_blank" rel="noopener noreferrer">Kostenlos reinschnuppern <span class="arr" aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="#kurse">Kurse entdecken</a>
+            </div>
+            <p class="hero-meta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Für Anfänger:innen geeignet · keine Vorerfahrung nötig
+            </p>
+          </div>
+
+          <div class="hero-figure">
+            <span class="glow" aria-hidden="true"></span>
+            <div class="hero-arch">
+              <picture>
+                <img src="assets/hero-juli-620.jpg" srcset="assets/hero-juli-410.jpg 410w, assets/hero-juli-620.jpg 620w, assets/hero-juli-820.jpg 820w" sizes="(max-width:940px) 256px, 410px" width="820" height="1025" alt="Juli, Yoga- und Meditationslehrerin von Inner Garden, lächelt in einer sonnigen Wiese" fetchpriority="high">
+              </picture>
+            </div>
+            <div class="leaf-badge">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 9-10 1 6-2 11-2 17z" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 20c0-4 2-7 6-9" stroke-linecap="round"/></svg>
+              <span><b>Bloom into Light</b>Dein innerer Garten</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VERTRAUENSLEISTE ============ -->
+    <!-- [KLÄREN: „Diplom-Psychologin" ist Julis öffentliche Selbstbezeichnung (Instagram/Udemy) — vor Go-Live von ihr bestätigen lassen. Kein Psychotherapie-Angebot; s. _projekt/OFFENE-FRAGEN.md] -->
+    <section class="trust" aria-label="Auf einen Blick">
+      <div class="wrap">
+        <div class="trust-inner">
+          <div class="trust-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14c2.5 0 6-1.5 6-6a6 6 0 0 0-12 0c0 4.5 3.5 6 6 6zM12 14v7M8 21h8"/></svg>
+            <span><b>Dipl.-Psychologin</b>Yoga &amp; Psychologie vereint</span>
+          </div>
+          <div class="trust-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span><b>Seit 2015</b>unterrichtet Yoga &amp; Meditation</span>
+          </div>
+          <div class="trust-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7 8 7 13 12 21 17 13 17 8 12 3z"/><path d="M12 12c-3 0-5-1.5-5-4M12 12c3 0 5-1.5 5-4"/></svg>
+            <span><b>Yin Yoga &amp; Meditation</b>sanft &amp; alltagstauglich</span>
+          </div>
+          <div class="trust-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/><circle cx="12" cy="12" r="10"/></svg>
+            <span><b>100 % online</b>in deinem Tempo, überall</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DER WEG ============ -->
+    <section id="weg" class="reveal">
+      <div class="wrap">
+        <div class="sec-head center">
+          <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Dein Weg nach innen</span>
+          <h2>Ankommen · Atmen · Aufblühen</h2>
+          <p>Ein innerer Garten wächst nicht auf Knopfdruck — er wird gepflegt. In drei sanften Schritten findest du zurück zu dir.</p>
+        </div>
+        <div class="weg-thread" aria-hidden="true">
+          <svg width="120" height="20" viewBox="0 0 120 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 10 Q30 -2 60 10 T118 10" stroke-linecap="round"/><circle cx="60" cy="10" r="2.5" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <div class="weg-grid">
+          <div class="weg-card">
+            <span class="weg-num">01</span>
+            <svg class="weg-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42c-8 0-14-6-14-15 0-10 8-18 14-23 6 5 14 13 14 23 0 9-6 15-14 15z"/><path d="M24 42V24M24 30c-3 0-5-2-5-6M24 27c3 0 5-2 5-5"/></svg>
+            <h3>Ankommen</h3>
+            <p>Erst einmal nichts müssen. Du legst den Tag ab und kommst an dem einen Ort an, der immer für dich da ist — bei dir selbst.</p>
+          </div>
+          <div class="weg-card">
+            <span class="weg-num">02</span>
+            <svg class="weg-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="13" opacity=".6"/><circle cx="24" cy="24" r="20" opacity=".3"/></svg>
+            <h3>Atmen</h3>
+            <p>Mit Atem, Yin Yoga und geführter Meditation beruhigst du dein Nervensystem. Anspannung darf gehen, Weichheit darf kommen.</p>
+          </div>
+          <div class="weg-card">
+            <span class="weg-num">03</span>
+            <svg class="weg-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44V26"/><g><path d="M24 26c-6 0-9-3-9-9 4 0 9 3 9 9zM24 22c6 0 9-3 9-9-4 0-9 3-9 9z"/></g><circle cx="24" cy="13" r="4"/></svg>
+            <h3>Aufblühen</h3>
+            <p>Aus Ruhe wächst Selbstliebe. Du begegnest dir freundlicher, lässt Altes los und blühst in dein eigenes Licht hinein.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FUNDSTÜCK ============ -->
+    <section class="fundstueck reveal">
+      <div class="wrap">
+        <div class="fund-grid">
+          <div class="fund-figure">
+            <div class="fund-frame">
+              <picture>
+                <img src="assets/fund-forest-640.jpg" srcset="assets/fund-forest-420.jpg 420w, assets/fund-forest-640.jpg 640w, assets/fund-forest-820.jpg 820w" sizes="(max-width:940px) 300px, 380px" width="820" height="1025" alt="Juli in einem weißen Kleid auf einem sonnendurchfluteten Waldweg" loading="lazy" decoding="async">
+              </picture>
+            </div>
+          </div>
+          <div class="fund-quote">
+            <svg class="mark" width="40" height="32" viewBox="0 0 40 32" fill="currentColor" aria-hidden="true"><path d="M0 32V18C0 8 5 2 15 0l2 5C11 7 8 10 8 15h7v17H0zm23 0V18c0-10 5-16 15-18l2 5c-6 2-9 5-9 10h7v17H23z"/></svg>
+            <blockquote>Ich lasse dich am schönsten Ort der Welt ankommen — <em>bei dir selbst.</em></blockquote>
+            <cite>Juli · Inner Garden</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANGEBOTE ============ -->
+    <section id="angebote" class="reveal">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Wie ich dich begleite</span>
+          <h2>Für jeden Moment das Richtige</h2>
+          <p>Ob du gerade erst anfängst oder tiefer gehen willst — du entscheidest, was dir jetzt guttut.</p>
+        </div>
+        <div class="ang-grid">
+          <div class="ang-card">
+            <svg class="ang-ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="15" r="5"/><path d="M9 33c1-6 5-9 11-9s10 3 11 9"/><path d="M20 20v6"/></svg>
+            <span class="anliegen">Wenn du nicht weißt, wo du anfangen sollst</span>
+            <h3>Geführte Meditationen</h3>
+            <p>Eine wachsende Sammlung sanfter Meditationen auf YouTube — zum Einschlafen, für den Morgen, für mehr innere Ruhe oder einfach zum Durchatmen. Kostenlos, jederzeit, für jede Stimmung.</p>
+            <a class="ang-link" href="https://www.youtube.com/@InnerGardenYoga" target="_blank" rel="noopener noreferrer">Auf YouTube ansehen <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <div class="ang-card">
+            <svg class="ang-ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 22a11 11 0 1 1-12-11 9 9 0 0 0 12 11z"/><path d="M6 34h28"/></svg>
+            <span class="anliegen">Wenn dein Körper zur Ruhe kommen will</span>
+            <h3>Yin Yoga &amp; Tiefenentspannung</h3>
+            <p>Lange, ruhig gehaltene Haltungen lösen sanft Faszien und Anspannung. Mit Yoga Nidra und Bodyscan gleitest du deinen Körper in echte, tiefe Entspannung.</p>
+            <a class="ang-link" href="#kurse">Zu den Kursen <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <div class="ang-card">
+            <svg class="ang-ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 34s-12-7-12-16a7 7 0 0 1 12-4 7 7 0 0 1 12 4c0 9-12 16-12 16z"/><path d="M20 12c3 4 3 8 0 12"/></svg>
+            <span class="anliegen">Wenn du liebevoller mit dir umgehen willst</span>
+            <h3>Online-Kurse zur Selbstliebe</h3>
+            <p>Vertiefende Kurse rund um Selbstliebe, Nervensystem und Loslassen — mit Meditationen, sanftem Yoga, Journaling und Workbook. In deinem Tempo, mit lebenslangem Zugang.</p>
+            <a class="ang-link" href="#kurse">Kurse ansehen <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KURSE ============ -->
+    <section id="kurse" class="kurse reveal">
+      <div class="wrap">
+        <div class="sec-head center">
+          <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Meine Online-Kurse</span>
+          <h2>Zeit, die nur dir gehört</h2>
+          <p>Drei liebevoll gestaltete Kurse — jeder eine kleine Reise nach innen. Kein Optimierungsdruck, keine To-do-Liste. Nur du und dein innerer Garten.</p>
+        </div>
+        <div class="kurs-grid">
+          <div class="kurs-card">
+            <div class="kurs-band"></div>
+            <div class="kurs-top">
+              <svg class="kurs-ic" viewBox="0 0 48 48" fill="none" stroke="#9E5040" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M24 25a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/>
+                <path d="M16.5 23A7.5 7.5 0 0 1 24 15.5 7.5 7.5 0 0 1 31.5 23 7.5 7.5 0 0 1 24 30.5"/>
+                <path d="M24 36A12 12 0 0 1 12 24"/>
+                <path d="M24 40V26"/><path d="M24 34c3.2 0 5.5-2.3 5.5-5.5"/>
+              </svg>
+            </div>
+            <div class="kurs-body">
+              <h3>Selbstliebe-Kurs</h3>
+              <p>Eine Reise zu bedingungsloser Selbstannahme: sanftere Worte an dich selbst, weniger innerer Kritiker, gesündere Grenzen. Mit 12 Meditationen, Selfcare-Workbook, Journal, 60&nbsp;Min. Yin Yoga, 50 Affirmationen &amp; privater Community.</p>
+              <div class="kurs-meta">
+                <span class="kurs-price"><s>111&nbsp;€</s>66&nbsp;€<small>lebenslanger Zugang</small></span>
+              </div>
+            </div>
+          </div>
+          <div class="kurs-card">
+            <div class="kurs-band"></div>
+            <div class="kurs-top">
+              <svg class="kurs-ic" viewBox="0 0 48 48" fill="none" stroke="#C4883B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="24" cy="24" r="8"/>
+                <path d="M24 6v4M24 38v4M6 24h4M38 24h4M11.5 11.5l2.8 2.8M33.7 33.7l2.8 2.8M36.5 11.5l-2.8 2.8M14.3 33.7l-2.8 2.8"/>
+              </svg>
+            </div>
+            <div class="kurs-body">
+              <h3>Bloom into Light</h3>
+              <p>Ein Ritual zur Sommersonnenwende in drei Phasen: Loslassen, was schwer ist — dich wieder öffnen — und ganz bei dir ankommen. Mit geführten Meditationen, sanftem Yin Yoga, Journaling-Impulsen und Nervensystem-Support.</p>
+              <div class="kurs-meta">
+                <span class="kurs-price"><s>66&nbsp;€</s>44&nbsp;€<small>im Vorverkauf</small></span>
+              </div>
+            </div>
+          </div>
+          <div class="kurs-card">
+            <div class="kurs-band"></div>
+            <div class="kurs-top">
+              <svg class="kurs-ic" viewBox="0 0 48 48" fill="none" stroke="#B5766A" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="24" cy="15" rx="5" ry="7"/>
+                <ellipse cx="24" cy="15" rx="5" ry="7" transform="rotate(72 24 24)"/>
+                <ellipse cx="24" cy="15" rx="5" ry="7" transform="rotate(144 24 24)"/>
+                <ellipse cx="24" cy="15" rx="5" ry="7" transform="rotate(216 24 24)"/>
+                <ellipse cx="24" cy="15" rx="5" ry="7" transform="rotate(288 24 24)"/>
+                <circle cx="24" cy="24" r="3.2" fill="#C4883B" stroke="none"/>
+              </svg>
+            </div>
+            <div class="kurs-body">
+              <h3>Soft Living</h3>
+              <p>Ein 10-Tage-Audio-Retreat für mehr innere Ruhe im Alltag. Tägliche Audio-Sessions, Meditationen und sanftes Yoga — im weichen „Soft-Living"-Rhythmus. Kein Optimierungsdruck, kein Leistungsdenken.</p>
+              <div class="kurs-meta">
+                <span class="kurs-price"><s>111&nbsp;€</s>66&nbsp;€<small>10-Tage-Retreat</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="kurs-foot">Alle Kurse gibt es in Julis Kursraum · <a href="https://myablefy.com/s/innergarden" target="_blank" rel="noopener noreferrer">zum Kursangebot ansehen →</a><br><span style="font-size:12px;color:var(--text-soft)">Preise &amp; Verfügbarkeit Stand der Recherche — vor dem Kauf bitte im Shop prüfen.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ ÜBER MICH ============ -->
+    <section id="ueber" class="reveal">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-figure">
+            <div class="about-photo">
+              <picture>
+                <img src="assets/ueber-juli-620.jpg" srcset="assets/ueber-juli-410.jpg 410w, assets/ueber-juli-620.jpg 620w, assets/ueber-juli-820.jpg 820w" sizes="(max-width:940px) 300px, 360px" width="820" height="1025" alt="Juli in einer Yoga-Haltung in einer Baumallee" loading="lazy" decoding="async">
+              </picture>
+            </div>
+          </div>
+          <div class="about-body">
+            <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Über Juli</span>
+            <h2>Psychologin mit Yogamatte</h2>
+            <p>Zum Yoga kam ich während meines Psychologie-Studiums — als Ausgleich zu all dem Denken und Analysieren. Auf der Matte habe ich gespürt, was Bücher mir nicht beibringen konnten: wie es sich anfühlt, wirklich bei mir anzukommen.</p>
+            <p class="small">Seitdem verbinde ich beide Welten. Als Diplom-Psychologin und Yoga- &amp; Meditationslehrerin gestalte ich sanfte, alltagstaugliche Angebote rund um Entspannung, Nervensystem und Selbstliebe — psychologisch fundiert, aber ohne Fachjargon. Seit 2015 begleite ich Menschen dabei, freundlicher mit sich zu werden.</p>
+            <div class="quals">
+              <span class="qual"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 4 2 10l10 6 10-6zM6 12v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg>Diplom-Psychologin</span>
+              <span class="qual"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7 8 7 13 12 21 17 13 17 8 12 3z"/></svg>Yogalehrerin</span>
+              <span class="qual"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2 2"/></svg>Meditationslehrerin</span>
+              <span class="qual"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M6 21V9l6-5 6 5v12"/></svg>Aus Schwielowsee bei Potsdam</span>
+            </div>
+            <div class="about-pull">
+              <p>„Pausen vom Alltag sind kein Nice-to-have — sie sind lebensnotwendig wie Essen und Trinken."</p>
+              <cite>— Juli</cite>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AUTORIN & BUCH ============ -->
+    <section class="autorin reveal">
+      <div class="wrap">
+        <div class="autorin-grid">
+          <div class="autorin-figure">
+            <div class="autorin-photo">
+              <picture>
+                <img src="assets/sonne-juli-620.jpg" srcset="assets/sonne-juli-410.jpg 410w, assets/sonne-juli-620.jpg 620w, assets/sonne-juli-820.jpg 820w" sizes="(max-width:940px) 300px, 380px" width="820" height="1025" alt="Juli lächelnd in einem Sonnenblumenfeld" loading="lazy" decoding="async">
+              </picture>
+            </div>
+          </div>
+          <div class="autorin-body">
+            <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Autorin &amp; Herzensprojekt</span>
+            <h2>Dieselbe Botschaft — auch für deinen Nachttisch</h2>
+            <p>Ob auf der Matte, in einer Meditation oder morgens beim ersten Kaffee: Julis Einladung bleibt dieselbe — sei freundlich zu dir. Genau daraus ist auch ihr Kartenset entstanden, damit dich diese Erinnerung durch den Tag begleitet.</p>
+            <div class="buch-card">
+              <img src="assets/buch-480.jpg" width="78" alt="Kartenset „Weil du wundervoll bist" von Juli, erschienen bei allegria">
+              <div>
+                <b>Weil du wundervoll bist</b>
+                <span>44 liebevolle Botschaften für jeden Tag</span>
+                <span class="allegria">erschienen bei allegria</span>
+              </div>
+            </div>
+            <div class="quals">
+              <span class="qual"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2zM4 19a2 2 0 0 1 2-2h12"/></svg>Buchautorin</span>
+              <span class="qual"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6L21 9.3l-4.5 4.3 1.1 6.4L12 17l-5.6 3 1.1-6.4L3 9.3l6.4-.7z"/></svg>5,0 ★ auf Udemy</span>
+              <span class="qual"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7 8 7 13 12 21 17 13 17 8 12 3z"/></svg>Große YouTube-Community</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FÜR WEN ============ -->
+    <section class="fuerwen reveal">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Passt das zu dir?</span>
+          <h2>Für wen mein Weg gemacht ist</h2>
+        </div>
+        <div class="fw-grid">
+          <div class="fw-col">
+            <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#AAB792" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7 8 7 13 12 21 17 13 17 8 12 3z"/></svg>Du bist hier richtig, wenn …</h3>
+            <ul class="fw-list fw-yes">
+              <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>du zur Ruhe kommen und dein Nervensystem beruhigen möchtest.</li>
+              <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>du sanftes Yoga suchst, das auch ohne Vorerfahrung guttut.</li>
+              <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>du wenig Zeit hast und nicht lange still sitzen kannst — kurze Einheiten reichen.</li>
+              <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>du liebevoller mit dir selbst umgehen möchtest.</li>
+            </ul>
+          </div>
+          <div class="fw-col">
+            <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D8A08C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 8s3 2 7 0 7 0 7 0"/></svg>Vielleicht (noch) nicht, wenn …</h3>
+            <ul class="fw-list fw-no">
+              <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>du ein schweißtreibendes, leistungsorientiertes Workout suchst.</li>
+              <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>du dir schnelle „Fixes" ohne eigenes Dranbleiben wünschst.</li>
+              <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>du akut in einer seelischen Krise bist — dann brauchst du echte, persönliche Hilfe (siehe unten).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="fw-note">
+          <strong>Ein ehrlicher Hinweis:</strong> Meine Angebote sind Selbstfürsorge und Begleitung — Yoga und Meditation für dein Wohlbefinden. Sie sind keine Psychotherapie und ersetzen keine ärztliche oder therapeutische Behandlung. Wenn es dir gerade sehr schlecht geht, hol dir bitte persönliche Unterstützung: die <a href="https://www.telefonseelsorge.de" target="_blank" rel="noopener noreferrer">Telefonseelsorge</a> ist rund um die Uhr kostenlos erreichbar unter <strong>0800 111 0 111</strong>, in akuten Notfällen wähle die <strong>112</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SO FUNKTIONIERT'S ============ -->
+    <section class="reveal">
+      <div class="wrap">
+        <div class="sec-head center">
+          <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Ganz einfach anfangen</span>
+          <h2>In drei Schritten bei dir</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step">
+            <span class="n">1</span>
+            <h3>Kostenlos reinschnuppern</h3>
+            <p>Starte mit einer geführten Meditation auf YouTube. Such dir aus, was gerade passt — nichts kostet, nichts bindet.</p>
+            <span class="dur">heute noch · 5–20 Min.</span>
+          </div>
+          <div class="step">
+            <span class="n">2</span>
+            <h3>Deinen Kurs wählen</h3>
+            <p>Wenn du tiefer gehen möchtest, wählst du den Kurs, der dich ruft — Selbstliebe, Bloom into Light oder Soft Living.</p>
+            <span class="dur">wann du magst</span>
+          </div>
+          <div class="step">
+            <span class="n">3</span>
+            <h3>In deinem Tempo üben</h3>
+            <p>Du bekommst dauerhaften Zugang und übst, wann und wo es dir guttut. Dein innerer Garten wächst mit jedem Mal.</p>
+            <span class="dur">lebenslang dabei</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="reveal">
+      <div class="wrap">
+        <div class="sec-head center">
+          <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Bevor du startest</span>
+          <h2>Häufige Fragen</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Brauche ich Vorerfahrung?</summary>
+            <div class="faq-a">Nein, überhaupt nicht. Meine Meditationen und Yin-Yoga-Einheiten sind so aufgebaut, dass du ohne jede Vorkenntnis mitmachen kannst. Ich leite dich Schritt für Schritt an.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Ich kann nicht lange still sitzen — geht das trotzdem?</summary>
+            <div class="faq-a">Gerade dann bist du richtig. Viele meiner Einheiten sind kurz und sanft, und du darfst dich hinlegen oder anlehnen. Es geht nicht ums Stillhalten, sondern ums Ankommen.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Wie läuft ein Online-Kurs ab?</summary>
+            <div class="faq-a">Du buchst den Kurs einmalig und bekommst Zugang zu allen Videos, Audios und Materialien. Du übst komplett in deinem Tempo — wann, wo und so oft du möchtest. Der Zugang bleibt dauerhaft.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Wie viel Zeit brauche ich?</summary>
+            <div class="faq-a">So wenig oder so viel, wie du hast. Schon 5–10 Minuten am Tag machen einen Unterschied. Alles ist so gestaltet, dass es sich in einen vollen Alltag einfügt, statt ihn voller zu machen.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Ist das eine Therapie?</summary>
+            <div class="faq-a">Nein. Ich bin Diplom-Psychologin, aber meine Angebote sind Yoga, Meditation und Selbstfürsorge — Begleitung für dein Wohlbefinden, keine Psychotherapie und kein Ersatz für ärztliche oder therapeutische Hilfe. In akuten Krisen findest du oben die passenden Anlaufstellen.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Was, wenn ich mehr wissen möchte?</summary>
+            <div class="faq-a">Schreib mir einfach. Du erreichst mich per E-Mail — ich freue mich über deine Nachricht und melde mich persönlich bei dir zurück.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MOOD-BAND ============ -->
+    <section class="mood reveal" aria-label="Julis Botschaft">
+      <div class="mood-bg"><img src="assets/blossom-band-980.jpg" srcset="assets/blossom-band-640.jpg 640w, assets/blossom-band-980.jpg 980w" sizes="100vw" width="980" height="605" alt="Blondes Haar mit einer zarten weißen Blüte im warmen Licht" loading="lazy" decoding="async"></div>
+      <div class="wrap">
+        <div class="mood-card">
+          <svg class="fly" width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 15.5c0 5-.7 12-1 16.5"/>
+            <path d="M20 16c-2.2-4.2-7.2-8-11.4-5.8-3 1.6-2.4 6 .6 8.2 2.8 2 7.8 2.2 10.8.9"/>
+            <path d="M20 16c2.2-4.2 7.2-8 11.4-5.8 3 1.6 2.4 6-.6 8.2-2.8 2-7.8 2.2-10.8.9"/>
+            <path d="M20 21c-1.8 3.2-5.6 6.4-9 5.2-2.4-.9-2-4.2 0-6.1 1.9-1.7 6.2-2 9-1.1"/>
+            <path d="M20 21c1.8 3.2 5.6 6.4 9 5.2 2.4-.9 2-4.2 0-6.1-1.9-1.7-6.2-2-9-1.1"/>
+            <path d="M20 14c-.4-1.6-1.4-2.6-2.8-3M20 14c.4-1.6 1.4-2.6 2.8-3"/>
+          </svg>
+          <p class="mood-line">Weil du <em>wundervoll</em> bist.</p>
+          <span class="mood-sub">Julis Erinnerung für jeden Tag</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAKT ============ -->
+    <section id="kontakt" class="kontakt reveal">
+      <div class="wrap">
+        <div class="kontakt-grid">
+          <div class="kontakt-info">
+            <span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C7 7 7 12 12 22 17 12 17 7 12 2z"/></svg>Sag Hallo</span>
+            <h2>Lass uns in Kontakt kommen</h2>
+            <p>Du hast eine Frage, oder möchtest einfach kurz Hallo sagen? Ich freue mich, von dir zu hören — und antworte dir persönlich.</p>
+            <div class="kontakt-lines">
+              <div class="kontakt-line">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <a href="mailto:hello@innergarden.de">hello@innergarden.de</a>
+              </div>
+              <div class="kontakt-line">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M6 21V9l6-5 6 5v12"/><path d="M10 21v-6h4v6"/></svg>
+                <span>Schwielowsee bei Potsdam · deutschlandweit online</span>
+              </div>
+            </div>
+            <div class="socials" aria-label="Inner Garden in den sozialen Medien">
+              <a href="https://www.youtube.com/@InnerGardenYoga" target="_blank" rel="noopener noreferrer" aria-label="Inner Garden auf YouTube">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.5A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.5a2.5 2.5 0 0 0 1.8-1.8C23 15.2 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/innergarden_/" target="_blank" rel="noopener noreferrer" aria-label="Inner Garden auf Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://www.facebook.com/inner.garden.yoga/" target="_blank" rel="noopener noreferrer" aria-label="Inner Garden auf Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9V7c0-1 .5-1.5 1.7-1.5H17V2.2C16.5 2.1 15.4 2 14.3 2 11.8 2 10 3.5 10 6.4V9H7v3.5h3V22h4v-9.5h3l.5-3.5H14z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <span class="demo-flag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+              Demo-Formular
+            </span>
+            <form id="demo-form" novalidate>
+              <div class="field">
+                <label for="name">Dein Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Wie darf ich dich nennen?">
+              </div>
+              <div class="field">
+                <label for="email">Deine E-Mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="fuer.deine.antwort@…">
+              </div>
+              <div class="field">
+                <label for="thema">Worum geht es?</label>
+                <select id="thema" name="thema">
+                  <option>Ich möchte einfach Hallo sagen</option>
+                  <option>Frage zu einem Kurs</option>
+                  <option>Frage zu den Meditationen</option>
+                  <option>Zusammenarbeit / Kooperation</option>
+                  <option>Etwas anderes</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="nachricht">Deine Nachricht</label>
+                <textarea id="nachricht" name="nachricht" placeholder="Schreib mir, was dich bewegt …"></textarea>
+              </div>
+              <div class="hp" aria-hidden="true"><label>Bitte leer lassen<input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Nachricht senden <span class="arr" aria-hidden="true">→</span></button>
+              <p class="form-note">Dies ist eine <strong>Design-Vorschau</strong> — das Formular versendet noch nichts. Im Live-Betrieb landet deine Nachricht direkt in Julis Postfach. Bis dahin gern per <a href="mailto:hello@innergarden.de">E-Mail</a>.</p>
+              <div class="form-msg" id="form-msg" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Inner Garden – Startseite" style="color:var(--cream);">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" stroke="#AAB792" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 15.5c0 5-.7 12-1 16.5"/>
+              <path d="M20 16c-2.2-4.2-7.2-8-11.4-5.8-3 1.6-2.4 6 .6 8.2 2.8 2 7.8 2.2 10.8.9"/>
+              <path d="M20 16c2.2-4.2 7.2-8 11.4-5.8 3 1.6 2.4 6-.6 8.2-2.8 2-7.8 2.2-10.8.9"/>
+              <path d="M20 21c-1.8 3.2-5.6 6.4-9 5.2-2.4-.9-2-4.2 0-6.1 1.9-1.7 6.2-2 9-1.1"/>
+              <path d="M20 21c1.8 3.2 5.6 6.4 9 5.2 2.4-.9 2-4.2 0-6.1-1.9-1.7-6.2-2-9-1.1"/>
+              <path d="M20 14c-.4-1.6-1.4-2.6-2.8-3M20 14c.4-1.6 1.4-2.6 2.8-3"/>
+            </svg>
+            <span><b>Inner Garden</b><span class="brand-sub">Yoga &amp; Meditation</span></span>
+          </a>
+          <p>Sanfte Meditation, Yin Yoga und psychologisch fundierte Selbstfürsorge mit Juli. Komm an — bei dir selbst.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Entdecken</h4>
+          <a href="#weg">Dein Weg</a>
+          <a href="#angebote">Angebote</a>
+          <a href="#kurse">Kurse</a>
+          <a href="#ueber">Über Juli</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+        <div class="footer-col">
+          <h4>Folge mir</h4>
+          <a href="https://www.youtube.com/@InnerGardenYoga" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.instagram.com/innergarden_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/inner.garden.yoga/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://myablefy.com/s/innergarden" target="_blank" rel="noopener noreferrer">Kursraum</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footprint">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7 8 7 13 12 21 17 13 17 8 12 3z"/></svg>
+          Handgemacht mit Ruhe · Schwielowsee bei Potsdam
+        </span>
+        <div class="legal-links">
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+      <p class="demo-footnote">Unverbindliche Design-Vorschau, erstellt von Lechcode (Landsberg am Lech) — noch nicht öffentlich, <code>noindex</code> aktiv. Texte neu verfasst aus öffentlich zugänglichen Informationen; Fotos aus Julis öffentlichen Profilen (Bildrechte vor Go-Live klären). Kontakt: info@lechcode.de</p>
+    </div>
+  </footer>
+
+  <!-- mobile sticky CTA -->
+  <div class="mobile-cta">
+    <a class="btn btn-primary" href="https://www.youtube.com/@InnerGardenYoga" target="_blank" rel="noopener noreferrer">Kostenlos starten</a>
+    <a class="btn btn-ghost" href="#kurse">Kurse</a>
+  </div>
+
+  <script>
+  (function(){
+    "use strict";
+    // Nav: blur ab Scroll
+    var header=document.getElementById('header');
+    var onScroll=function(){header.classList.toggle('scrolled',window.scrollY>24);};
+    onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+    // Burger / Mobile-Menü
+    var burger=document.getElementById('burger'),links=document.getElementById('navlinks');
+    function setMenu(open){
+      links.classList.toggle('open',open);
+      document.body.classList.toggle('menu-open',open);
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.setAttribute('aria-label',open?'Menü schließen':'Menü öffnen');
+    }
+    burger.addEventListener('click',function(){setMenu(!links.classList.contains('open'));});
+    links.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+
+    // Scroll-Reveal
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els=document.querySelectorAll('.reveal');
+    function reveal(el){el.classList.add('in');}
+    if(reduce||!('IntersectionObserver' in window)){els.forEach(reveal);}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){reveal(e.target);io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+      els.forEach(function(el){io.observe(el);});
+    }
+
+    // Demo-Formular (versendet nichts)
+    var form=document.getElementById('demo-form'),msg=document.getElementById('form-msg');
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(form.botcheck && form.botcheck.value)return; // Honeypot
+      msg.className='form-msg ok';
+      msg.textContent='Danke, '+((form.name.value||'').trim().split(' ')[0]||'du')+' — deine Nachricht ist unterwegs. Atme einmal tief durch; im Live-Betrieb meldet Juli sich persönlich bei dir. 🌸';
+      form.querySelector('button[type=submit]').disabled=true;
+      msg.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+    });
+  })();
+  </script>
+</body>
+</html>

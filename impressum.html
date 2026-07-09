@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Impressum | Inner Garden</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23F5EFE4'/%3E%3Cpath d='M16 26V13' stroke='%237C8A66' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M16 16c-4 0-6-2-6-6 4 0 6 2 6 6z' fill='%237C8A66'/%3E%3Cpath d='M16 14c4 0 6-2 6-6-4 0-6 2-6 6z' fill='%23A9B792'/%3E%3Ccircle cx='16' cy='9' r='2.4' fill='%23C4883B'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/fonts.css">
+  <style>
+    :root{--cream:#F5EFE4;--paper:#FBF7EF;--ink:#2A3122;--text:#3C4433;--text-soft:#5E6B4B;--clay:#A9542F;--sage:#7C8A66;--line:rgba(42,49,34,.14);
+      --serif:"Newsreader","Newsreader Fallback",Georgia,serif;--sans:"Figtree","Figtree Fallback",Arial,sans-serif;}
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:var(--sans);background:var(--cream);color:var(--text);line-height:1.7;padding:clamp(28px,6vw,80px) 0;}
+    .wrap{width:min(720px,90vw);margin-inline:auto;}
+    a.back{display:inline-flex;align-items:center;gap:.5em;color:var(--clay);font-weight:600;margin-bottom:2rem;}
+    h1{font-family:var(--serif);font-size:clamp(30px,5vw,44px);color:var(--ink);margin-bottom:.5rem;letter-spacing:-.01em;}
+    h2{font-family:var(--serif);font-size:1.35rem;color:var(--ink);margin:2rem 0 .6rem;}
+    p{margin-bottom:.8rem;}
+    .note{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--sage);border-radius:14px;padding:1.4rem 1.6rem;margin:1.5rem 0;color:var(--text-soft);}
+    .note strong{color:var(--ink);}
+    a{color:var(--clay);}
+    footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--text-soft);}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Zurück zur Startseite</a>
+    <h1>Impressum</h1>
+    <div class="note">
+      <p><strong>Diese Seite ist Teil einer unverbindlichen Design-Vorschau.</strong> Das vollständige, rechtssichere Impressum nach § 5 DDG wird bei Beauftragung mit den bestätigten Angaben von Juli erstellt (Name, ladungsfähige Anschrift, Kontakt, USt-IdNr.).</p>
+      <p>Die Vorschau ist nicht öffentlich beworben und mit <code>noindex</code> von der Google-Indexierung ausgenommen.</p>
+    </div>
+    <h2>Angebot &amp; Umsetzung der Vorschau</h2>
+    <p>Erstellt als Design-Entwurf von <strong>Lechcode</strong> — Schönbach &amp; Storz GbR, Landsberg am Lech.<br>Kontakt: <a href="mailto:info@lechcode.de">info@lechcode.de</a></p>
+    <footer>© <span id="y"></span> Inner Garden · Vorschau von Lechcode. <a href="index.html">Zur Startseite</a></footer>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
